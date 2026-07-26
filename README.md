@@ -1,33 +1,61 @@
-# Hi, I'm Abdallah Alotaibi 👋
+# Abdallah Alotaibi
 
-Cybersecurity graduate based in Saudi Arabia, focused on GRC, security automation, application security, and secure software development.
+Cybersecurity & Compliance | Intern at NAJIM Systems | PMU IT Graduate | eJPTv2 | ISO/IEC 27001 Lead Auditor | ICCA
 
-## About Me
+I am an Information Technology graduate from Prince Mohammad Bin Fahd University, currently working as a Cybersecurity and Compliance Intern at NAJIM Systems.
 
-- 🔐 Interested in cybersecurity, GRC, API security, and multi-tenant security
-- 🛠️ Building security tools using Go and Python
-- ☁️ Learning cloud security, automation, and DevSecOps
-- ✅ eJPT certified
-- 🎯 Currently studying Python, Linux, REST APIs, and network automation
+My work and interests include cybersecurity governance, risk and compliance, security automation, application security, API security, cloud security, and secure software development.
 
-## Featured Projects
+## Experience
 
-- [CredScope](https://github.com/Bavlik/CredScope) — Credential exposure detection and security analysis tool
-- [PMUCTF](https://github.com/Bavlik/PMUCTF) — Cybersecurity learning and CTF platform
-- [TenantGuard](https://github.com/Bavlik/TenantGuard) — Multi-tenant isolation security testing tool
-- [Rasid DLP Demo](https://github.com/Bavlik/rasid-dlp-demo) — Secure file handling and DLP demonstration
+**Cybersecurity & Compliance Intern**  
+NAJIM Systems
 
-## Technologies
+- Supporting cybersecurity governance and compliance activities
+- Developing security policies, procedures, checklists, and supporting evidence
+- Working with access control, endpoint security, Active Directory, MFA, backup, and security baselines
+- Supporting compliance readiness and cybersecurity risk management
+- Reviewing technical controls across IT infrastructure and cloud environments
 
-`Go` `Python` `FastAPI` `Next.js` `PostgreSQL` `Docker` `Linux` `Azure` `GitHub Actions`
+## Websites
+
+- [PMUCTF](https://pmuctf.com) — Cybersecurity learning and CTF platform
+- [Abdallah CV](https://abdullahcv.com) — Personal website and professional portfolio
+
+## Featured Project
+
+### CredScope
+
+A security-focused tool for detecting, analysing, and managing exposed credentials in software repositories.
+
+[View CredScope on GitHub](https://github.com/Bavlik/CredScope)
+
+## Technical Skills
+
+- Cybersecurity Governance, Risk, and Compliance
+- Information Security Policies and Procedures
+- ISO/IEC 27001
+- Security Automation
+- Application and API Security
+- Python and Go
+- Linux and Windows
+- Active Directory
+- Microsoft Azure
+- Docker
+- FastAPI
+- Next.js
+- PostgreSQL
+- GitHub Actions
 
 ## Certifications
 
-- eJPT
+- eJPTv2
+- ISO/IEC 27001 Lead Auditor
+- ICCA
 - Python Essentials 2
 - Linux Essentials
-- Cisco Networking Academy courses
 
-## Connect
+## Contact
 
-[LinkedIn](https://www.linkedin.com/in/abdallah-cyber)
+- [LinkedIn](https://www.linkedin.com/in/abdallah-cyber)
+- [Personal Website](https://abdullahcv.com)
